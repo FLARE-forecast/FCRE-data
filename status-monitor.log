@@ -160821,3 +160821,160 @@
 12/03/26 08:25:06 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2001ms
 12/03/26 08:25:06 EST -0500 | rtt min/avg/max/mdev = 73.165/117.048/185.100/48.788 ms
 12/03/26 08:25:06 EST -0500 | ##########  END  ##########
+12/03/26 14:25:01 EST -0500 | ########## START ##########
+12/03/26 14:25:01 EST -0500 |  14:25:01 up 13:59,  0 users,  load average: 0.06, 0.03, 0.00
+12/03/26 14:25:01 EST -0500 | reboot   system boot  5.15.0-117-gener Thu Dec  3 00:25   still running
+12/03/26 14:25:01 EST -0500 | reboot   system boot  5.15.0-117-gener Wed Dec  2 00:25 - 00:10  (23:45)
+12/03/26 14:25:01 EST -0500 | reboot   system boot  5.15.0-117-gener Tue Dec  1 00:25 - 00:10  (23:45)
+12/03/26 14:25:01 EST -0500 | reboot   system boot  5.15.0-117-gener Mon Nov 30 11:59 - 00:10  (12:10)
+12/03/26 14:25:01 EST -0500 | reboot   system boot  5.15.0-117-gener Mon Nov 30 00:25 - 00:10  (23:45)
+12/03/26 14:25:01 EST -0500 | Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+12/03/26 14:25:01 EST -0500 | Bus 001 Device 004: ID 0424:2514 Microchip Technology, Inc. (formerly SMSC) USB 2.0 Hub
+12/03/26 14:25:01 EST -0500 | Bus 001 Device 031: ID 1410:9032 Novatel Wireless MiFi USB730L
+12/03/26 14:25:01 EST -0500 | Bus 001 Device 002: ID 1a86:55d4 QinHeng Electronics USB Single Serial
+12/03/26 14:25:01 EST -0500 | Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+12/03/26 14:25:01 EST -0500 | [    3.434640] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:01 EST -0500 | [    9.296948] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:01 EST -0500 | [   10.187412] cdc_ether 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:01 EST -0500 | [   14.504731] cdc_ether 1-6:1.0 enx0015ff030033: unregister 'cdc_ether' usb-0000:00:15.0-6, CDC Ethernet Device
+12/03/26 14:25:01 EST -0500 | [   43.336145] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:01 EST -0500 | [  256.479610] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:01 EST -0500 | [  257.481453] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:01 EST -0500 | [  411.047414] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:01 EST -0500 | [  412.072161] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:01 EST -0500 | [  497.447309] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:01 EST -0500 | [  498.446003] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:01 EST -0500 | [  633.962508] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:01 EST -0500 | [  634.992753] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [  721.459767] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [  722.460315] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [  882.594927] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [  883.591556] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [ 1156.127087] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [ 1157.135923] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [ 1278.942993] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [ 1279.982950] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [ 1299.865752] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [ 1300.730447] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [ 1456.811530] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [ 1457.820456] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [ 1605.082378] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [ 1606.091778] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [ 1682.504696] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [ 1683.504263] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [ 1756.655583] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [ 1757.603926] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [ 1789.028249] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [ 1789.924583] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [ 1906.871036] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [ 1907.843913] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [20654.784434] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [20655.802765] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [35614.292997] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [35615.305961] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [42537.696025] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [42538.696170] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [42739.928118] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [42740.933147] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [43009.673388] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [43010.715507] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [43150.708585] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [43151.747943] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [43361.823201] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [43362.805213] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [43461.702780] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [43462.661592] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [43578.766699] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [43579.774703] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [43841.893480] rndis_host 1-6:1.0 enx0015ff030033: unregister 'rndis_host' usb-0000:00:15.0-6, RNDIS device
+12/03/26 14:25:02 EST -0500 | [43842.902215] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [43842.894679] hid-generic 0003:1410:9032.001C: hiddev0,hidraw0: USB HID v1.01 Device [Novatel Wireless MiFi USB730L] on usb-0000:00:15.0-6/input2
+12/03/26 14:25:02 EST -0500 | [43842.894823] option 1-6:1.3: GSM modem (1-port) converter detected
+12/03/26 14:25:02 EST -0500 | [43842.894982] usb 1-6: GSM modem (1-port) converter now attached to ttyUSB0
+12/03/26 14:25:02 EST -0500 | [43842.902215] rndis_host 1-6:1.0 enx0015ff030033: renamed from eth0
+12/03/26 14:25:02 EST -0500 | [43990.491081] device CIBR6a110005fff entered promiscuous mode
+12/03/26 14:25:02 EST -0500 | [44889.787546] device CIBR6a110005fff left promiscuous mode
+12/03/26 14:25:02 EST -0500 | [44980.973725] device CIBR6a110005fff entered promiscuous mode
+12/03/26 14:25:02 EST -0500 | [45076.345380] device CIBR6a110005fff left promiscuous mode
+12/03/26 14:25:02 EST -0500 | [45298.539165] device tnc0 entered promiscuous mode
+12/03/26 14:25:02 EST -0500 | [48899.040117] device tnc0 entered promiscuous mode
+12/03/26 14:25:02 EST -0500 | Filesystem                         Size  Used Avail Use% Mounted on
+12/03/26 14:25:02 EST -0500 | tmpfs                              374M  1.4M  373M   1% /run
+12/03/26 14:25:02 EST -0500 | /dev/mapper/ubuntu--vg-ubuntu--lv   57G   23G   32G  42% /
+12/03/26 14:25:02 EST -0500 | tmpfs                              1.9G     0  1.9G   0% /dev/shm
+12/03/26 14:25:02 EST -0500 | tmpfs                              5.0M     0  5.0M   0% /run/lock
+12/03/26 14:25:02 EST -0500 | /dev/sda1                           59G   17G   39G  31% /data
+12/03/26 14:25:02 EST -0500 | /dev/mmcblk0p2                     2.0G  379M  1.5G  21% /boot
+12/03/26 14:25:02 EST -0500 | /dev/mmcblk0p1                     1.1G  6.1M  1.1G   1% /boot/efi
+12/03/26 14:25:02 EST -0500 | 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+12/03/26 14:25:02 EST -0500 |     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+12/03/26 14:25:02 EST -0500 |     inet 127.0.0.1/8 scope host lo
+12/03/26 14:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/03/26 14:25:02 EST -0500 |     inet6 ::1/128 scope host 
+12/03/26 14:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/03/26 14:25:02 EST -0500 | 2: enp1s0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN group default qlen 1000
+12/03/26 14:25:02 EST -0500 |     link/ether 00:01:c0:2a:9d:32 brd ff:ff:ff:ff:ff:ff
+12/03/26 14:25:02 EST -0500 | 3: eno1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+12/03/26 14:25:02 EST -0500 |     link/ether 00:01:c0:2a:9e:19 brd ff:ff:ff:ff:ff:ff
+12/03/26 14:25:02 EST -0500 |     altname enp2s0
+12/03/26 14:25:02 EST -0500 |     inet 10.10.1.2/24 brd 10.10.1.255 scope global eno1
+12/03/26 14:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/03/26 14:25:02 EST -0500 |     inet6 fe80::201:c0ff:fe2a:9e19/64 scope link 
+12/03/26 14:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/03/26 14:25:02 EST -0500 | 6: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+12/03/26 14:25:02 EST -0500 |     link/ether 02:42:ce:1a:6d:5c brd ff:ff:ff:ff:ff:ff
+12/03/26 14:25:02 EST -0500 |     inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+12/03/26 14:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/03/26 14:25:02 EST -0500 | 7: ovs-system: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN group default qlen 1000
+12/03/26 14:25:02 EST -0500 |     link/ether be:1b:2e:fa:fd:ca brd ff:ff:ff:ff:ff:ff
+12/03/26 14:25:02 EST -0500 | 8: eviCIBR6: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1410 qdisc noqueue state UNKNOWN group default qlen 1000
+12/03/26 14:25:02 EST -0500 |     link/ether 2e:27:da:80:f6:4a brd ff:ff:ff:ff:ff:ff
+12/03/26 14:25:02 EST -0500 | 9: appCIBR6: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1350 qdisc noqueue state UNKNOWN group default qlen 1000
+12/03/26 14:25:02 EST -0500 |     link/ether 0a:ba:7e:2a:4e:45 brd ff:ff:ff:ff:ff:ff
+12/03/26 14:25:02 EST -0500 |     inet 10.10.100.7/24 scope global appCIBR6
+12/03/26 14:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/03/26 14:25:02 EST -0500 | 64: enx0015ff030033: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UNKNOWN group default qlen 1000
+12/03/26 14:25:02 EST -0500 |     link/ether 00:15:ff:03:00:33 brd ff:ff:ff:ff:ff:ff
+12/03/26 14:25:02 EST -0500 |     inet 100.93.177.100/29 metric 100 brd 100.93.177.103 scope global dynamic enx0015ff030033
+12/03/26 14:25:02 EST -0500 |        valid_lft 4255sec preferred_lft 4255sec
+12/03/26 14:25:02 EST -0500 |     inet6 2600:1003:b85e:31b4:215:ffff:fe03:33/64 scope global dynamic mngtmpaddr noprefixroute 
+12/03/26 14:25:02 EST -0500 |        valid_lft 86386sec preferred_lft 14386sec
+12/03/26 14:25:02 EST -0500 |     inet6 fe80::215:ffff:fe03:33/64 scope link 
+12/03/26 14:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/03/26 14:25:02 EST -0500 | 69: tnc0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 400 qdisc tbf state UNKNOWN group default qlen 10
+12/03/26 14:25:02 EST -0500 |     link/ether 4a:b9:c7:b4:5a:bb brd ff:ff:ff:ff:ff:ff
+12/03/26 14:25:02 EST -0500 |     inet 10.10.101.1/24 brd 10.10.101.255 scope global tnc0
+12/03/26 14:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/03/26 14:25:02 EST -0500 | 70: nebula1: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1300 qdisc fq_codel state UNKNOWN group default qlen 500
+12/03/26 14:25:02 EST -0500 |     link/none 
+12/03/26 14:25:02 EST -0500 |     inet 10.10.200.7/24 scope global nebula1
+12/03/26 14:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/03/26 14:25:02 EST -0500 |     inet6 fe80::c47:b9f0:1879:a5b7/64 scope link stable-privacy 
+12/03/26 14:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/03/26 14:25:02 EST -0500 | Thu Dec  3 14:22:30 2026 [pid 420392] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-data/FCRmet.csv", 1204 bytes, 11.86Kbyte/sec
+12/03/26 14:25:02 EST -0500 | Thu Dec  3 14:22:30 2026 [pid 420395] CONNECT: Client "::ffff:10.10.1.1"
+12/03/26 14:25:02 EST -0500 | Thu Dec  3 14:22:30 2026 [pid 420394] [ftpuser] OK LOGIN: Client "::ffff:10.10.1.1"
+12/03/26 14:25:02 EST -0500 | Thu Dec  3 14:22:30 2026 [pid 420396] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-raw-data/FCRmet.csv", 1204 bytes, 12.79Kbyte/sec
+12/03/26 14:25:02 EST -0500 | Thu Dec  3 14:22:30 2026 [pid 420398] CONNECT: Client "::ffff:10.10.1.1"
+12/03/26 14:25:02 EST -0500 | Thu Dec  3 14:22:30 2026 [pid 420397] [ftpuser] OK LOGIN: Client "::ffff:10.10.1.1"
+12/03/26 14:25:02 EST -0500 | Thu Dec  3 14:22:30 2026 [pid 420399] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-data/stats.csv", 872 bytes, 13.89Kbyte/sec
+12/03/26 14:25:02 EST -0500 | Thu Dec  3 14:22:31 2026 [pid 420401] CONNECT: Client "::ffff:10.10.1.1"
+12/03/26 14:25:02 EST -0500 | Thu Dec  3 14:22:31 2026 [pid 420400] [ftpuser] OK LOGIN: Client "::ffff:10.10.1.1"
+12/03/26 14:25:02 EST -0500 | Thu Dec  3 14:22:31 2026 [pid 420402] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-raw-data/stats.csv", 872 bytes, 12.88Kbyte/sec
+12/03/26 14:25:12 EST -0500 | PING github.com (140.82.114.3) 56(84) bytes of data.
+12/03/26 14:25:12 EST -0500 | 64 bytes from lb-140-82-114-3-iad.github.com (140.82.114.3): icmp_seq=1 ttl=241 time=70.4 ms
+12/03/26 14:25:13 EST -0500 | 64 bytes from lb-140-82-114-3-iad.github.com (140.82.114.3): icmp_seq=2 ttl=241 time=47.1 ms
+12/03/26 14:25:14 EST -0500 | 64 bytes from lb-140-82-114-3-iad.github.com (140.82.114.3): icmp_seq=3 ttl=241 time=185 ms
+12/03/26 14:25:14 EST -0500 | 
+12/03/26 14:25:14 EST -0500 | --- github.com ping statistics ---
+12/03/26 14:25:14 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+12/03/26 14:25:14 EST -0500 | rtt min/avg/max/mdev = 47.097/100.847/185.096/60.324 ms
+12/03/26 14:25:14 EST -0500 | PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+12/03/26 14:25:14 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=1 ttl=113 time=93.9 ms
+12/03/26 14:25:15 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=2 ttl=113 time=533 ms
+12/03/26 14:25:16 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=3 ttl=113 time=92.0 ms
+12/03/26 14:25:16 EST -0500 | 
+12/03/26 14:25:16 EST -0500 | --- 8.8.8.8 ping statistics ---
+12/03/26 14:25:16 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+12/03/26 14:25:16 EST -0500 | rtt min/avg/max/mdev = 92.034/239.569/532.730/207.297 ms
+12/03/26 14:25:16 EST -0500 | ##########  END  ##########
