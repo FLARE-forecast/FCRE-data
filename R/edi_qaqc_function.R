@@ -108,7 +108,7 @@ qaqc_fcrmet <- function(data_file = 'https://raw.githubusercontent.com/FLARE-for
   
   
   # Set timezone as EST. Streaming sensors don't observe daylight savings
-  Met$DateTime <- force_tz(as.POSIXct(Met$DateTime), tzone = "EST")
+  Met$DateTime <- force_tz(as.POSIXct(Met$DateTime), tzone = "Etc/GMT+5")
   
   
   ## ADD MAINTENANCE LOG FLAGS (manual edits to the data for suspect samples or human error)
@@ -123,8 +123,8 @@ qaqc_fcrmet <- function(data_file = 'https://raw.githubusercontent.com/FLARE-for
   log <- log_read
   
   # Set timezone as EST. Streaming sensors don't observe daylight savings
-  log$TIMESTAMP_start <- force_tz(as.POSIXct(log$TIMESTAMP_start), tzone = "EST")
-  log$TIMESTAMP_end <- force_tz(as.POSIXct(log$TIMESTAMP_end), tzone = "EST")
+  log$TIMESTAMP_start <- force_tz(as.POSIXct(log$TIMESTAMP_start), tzone = "Etc/GMT+5")
+  log$TIMESTAMP_end <- force_tz(as.POSIXct(log$TIMESTAMP_end), tzone = "Etc/GMT+5")
   
   ### identify the date subsetting for the data. If no date given then use the date of the first and last rows of the data frame
   if (!is.null(start_date)){
