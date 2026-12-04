@@ -1,8 +1,8 @@
 name: GitHub Monitor fcre-catwalk-data
 on:
+  workflow_dispatch:
   schedule:
-    - cron: "20 * * * *" #Check every hour
-  workflow_dispatch: 
+    - cron: "20 * * * *" #Check every hour 
 jobs:
   Github-monitoring:
     runs-on: ubuntu-latest
