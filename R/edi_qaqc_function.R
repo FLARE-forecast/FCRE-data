@@ -111,7 +111,7 @@ qaqc_fcr <- function(data_file,
   catdata <- catdata[order(catdata$DateTime),]
   
   #force tz check 
-  catdata$DateTime <- force_tz(as.POSIXct(catdata$DateTime), tzone = "EST")
+  catdata$DateTime <- force_tz(as.POSIXct(catdata$DateTime), tzone = "Etc/GMT+5")
   
   # Take out the EXO_Date and EXO_Time column because we don't publish them 
   
@@ -132,13 +132,13 @@ qaqc_fcr <- function(data_file,
   ))
   
   #force tz check 
-  log$TIMESTAMP_start <- force_tz(as.POSIXct(log$TIMESTAMP_start), tzone = "EST")
-  log$TIMESTAMP_end <- force_tz(as.POSIXct(log$TIMESTAMP_end), tzone = "EST")
+  log$TIMESTAMP_start <- force_tz(as.POSIXct(log$TIMESTAMP_start), tzone = "Etc/GMT+5")
+  log$TIMESTAMP_end <- force_tz(as.POSIXct(log$TIMESTAMP_end), tzone = "Etc/GMT+5")
   
   ### identify the date subsetting for the data
   if (!is.null(start_date)){
     #force tz check 
-    start_date <- force_tz(as.POSIXct(start_date), tzone = "EST")
+    start_date <- force_tz(as.POSIXct(start_date), tzone = "Etc/GMT+5")
     
     catdata <- catdata %>% 
       filter(DateTime >= start_date)
@@ -149,7 +149,7 @@ qaqc_fcr <- function(data_file,
   
   if(!is.null(end_date)){
     #force tz check 
-    end_date <- force_tz(as.POSIXct(end_date), tzone = "EST")
+    end_date <- force_tz(as.POSIXct(end_date), tzone = "Etc/GMT+5")
     
     catdata <- catdata %>% 
       filter(DateTime <= end_date)
