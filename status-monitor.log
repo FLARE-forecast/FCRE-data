@@ -148780,3 +148780,79 @@
 12/07/26 20:28:51 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2003ms
 12/07/26 20:28:51 EST -0500 | rtt min/avg/max/mdev = 6.920/6.943/6.959/0.016 ms
 12/07/26 20:28:51 EST -0500 | ##########  END  ##########
+12/08/26 03:25:02 EST -0500 | ########## START ##########
+12/08/26 03:25:02 EST -0500 |  03:25:02 up 10:54,  0 users,  load average: 0.04, 0.02, 0.00
+12/08/26 03:25:02 EST -0500 | reboot   system boot  5.15.0-208-gener Mon Dec  7 16:31   still running
+12/08/26 03:25:02 EST -0500 | reboot   system boot  5.15.0-208-gener Mon Dec  7 16:18 - 16:25  (00:07)
+12/08/26 03:25:02 EST -0500 | 
+12/08/26 03:25:02 EST -0500 | wtmp begins Mon Dec  7 16:18:04 2026
+12/08/26 03:25:02 EST -0500 | Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+12/08/26 03:25:02 EST -0500 | Bus 001 Device 004: ID 0424:2514 Microchip Technology, Inc. (formerly SMSC) USB 2.0 Hub
+12/08/26 03:25:02 EST -0500 | Bus 001 Device 003: ID 413c:2107 Dell Computer Corp. KB212-B Quiet Key Keyboard
+12/08/26 03:25:02 EST -0500 | Bus 001 Device 002: ID 413c:3010 Dell Computer Corp. Optical Wheel Mouse
+12/08/26 03:25:02 EST -0500 | Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+12/08/26 03:25:02 EST -0500 | [12092.925338] EXT4-fs (sda1): mounted filesystem without journal. Opts: noload. Quota mode: none.
+12/08/26 03:25:02 EST -0500 | [12114.993163] EXT4-fs (sda1): mounted filesystem with ordered data mode. Opts: (null). Quota mode: none.
+12/08/26 03:25:02 EST -0500 | [12297.938308] audit: type=1400 audit(1796691356.082:25): apparmor="STATUS" operation="profile_remove" profile="unconfined" name="tcpdump" pid=15632 comm="apparmor_parser"
+12/08/26 03:25:02 EST -0500 | [12387.701193] overlayfs: idmapped layers are currently not supported
+12/08/26 03:25:02 EST -0500 | [12387.707225] overlayfs: idmapped layers are currently not supported
+12/08/26 03:25:02 EST -0500 | [12392.717559] audit: type=1400 audit(1796691450.868:26): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=17003 comm="apparmor_parser"
+12/08/26 03:25:02 EST -0500 | [12393.322982] Initializing XFRM netlink socket
+12/08/26 03:25:02 EST -0500 | [12393.380839] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+12/08/26 03:25:02 EST -0500 | [12526.951218] device lo entered promiscuous mode
+12/08/26 03:25:02 EST -0500 | [12527.961384] device lo left promiscuous mode
+12/08/26 03:25:02 EST -0500 | Filesystem      Size  Used Avail Use% Mounted on
+12/08/26 03:25:02 EST -0500 | tmpfs           374M  1.3M  373M   1% /run
+12/08/26 03:25:02 EST -0500 | /dev/mmcblk0p2   57G  7.5G   47G  14% /
+12/08/26 03:25:02 EST -0500 | tmpfs           1.9G     0  1.9G   0% /dev/shm
+12/08/26 03:25:02 EST -0500 | tmpfs           5.0M     0  5.0M   0% /run/lock
+12/08/26 03:25:02 EST -0500 | /dev/mmcblk0p1  1.1G  6.1M  1.1G   1% /boot/efi
+12/08/26 03:25:02 EST -0500 | tmpfs           374M  4.0K  374M   1% /run/user/1000
+12/08/26 03:25:02 EST -0500 | /dev/sda1        59G  9.9G   46G  18% /data
+12/08/26 03:25:02 EST -0500 | 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+12/08/26 03:25:02 EST -0500 |     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+12/08/26 03:25:02 EST -0500 |     inet 127.0.0.1/8 scope host lo
+12/08/26 03:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/08/26 03:25:02 EST -0500 |     inet6 ::1/128 scope host 
+12/08/26 03:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/08/26 03:25:02 EST -0500 | 2: enp1s0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+12/08/26 03:25:02 EST -0500 |     link/ether 00:01:c0:2a:9e:51 brd ff:ff:ff:ff:ff:ff
+12/08/26 03:25:02 EST -0500 |     inet 128.173.185.239/22 metric 100 brd 128.173.187.255 scope global dynamic enp1s0
+12/08/26 03:25:02 EST -0500 |        valid_lft 2006sec preferred_lft 2006sec
+12/08/26 03:25:02 EST -0500 |     inet6 2001:468:c80:610b:201:c0ff:fe2a:9e51/64 scope global dynamic mngtmpaddr noprefixroute 
+12/08/26 03:25:02 EST -0500 |        valid_lft 2591999sec preferred_lft 604799sec
+12/08/26 03:25:02 EST -0500 |     inet6 fe80::201:c0ff:fe2a:9e51/64 scope link 
+12/08/26 03:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/08/26 03:25:02 EST -0500 | 3: eno1: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN group default qlen 1000
+12/08/26 03:25:02 EST -0500 |     link/ether 00:01:c0:2a:9d:3c brd ff:ff:ff:ff:ff:ff
+12/08/26 03:25:02 EST -0500 |     altname enp2s0
+12/08/26 03:25:02 EST -0500 |     inet6 fe80::201:c0ff:fe2a:9d3c/64 scope link 
+12/08/26 03:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/08/26 03:25:02 EST -0500 | 4: nebula1: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1300 qdisc fq_codel state UNKNOWN group default qlen 500
+12/08/26 03:25:02 EST -0500 |     link/none 
+12/08/26 03:25:02 EST -0500 |     inet 10.10.200.11/24 scope global nebula1
+12/08/26 03:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/08/26 03:25:02 EST -0500 |     inet6 fe80::357a:6901:74ca:dc10/64 scope link stable-privacy 
+12/08/26 03:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/08/26 03:25:02 EST -0500 | 5: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+12/08/26 03:25:02 EST -0500 |     link/ether da:95:c9:e6:96:dd brd ff:ff:ff:ff:ff:ff
+12/08/26 03:25:02 EST -0500 |     inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+12/08/26 03:25:02 EST -0500 |        valid_lft forever preferred_lft forever
+12/08/26 03:25:02 EST -0500 | tail: cannot open '/var/log/vsftpd.log' for reading: Permission denied
+12/08/26 03:25:02 EST -0500 | PING github.com (140.82.114.3) 56(84) bytes of data.
+12/08/26 03:25:02 EST -0500 | 64 bytes from github.com (140.82.114.3): icmp_seq=1 ttl=45 time=7.30 ms
+12/08/26 03:25:03 EST -0500 | 64 bytes from github.com (140.82.114.3): icmp_seq=2 ttl=45 time=7.38 ms
+12/08/26 03:25:04 EST -0500 | 64 bytes from github.com (140.82.114.3): icmp_seq=3 ttl=45 time=7.95 ms
+12/08/26 03:25:04 EST -0500 | 
+12/08/26 03:25:04 EST -0500 | --- github.com ping statistics ---
+12/08/26 03:25:04 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2004ms
+12/08/26 03:25:04 EST -0500 | rtt min/avg/max/mdev = 7.304/7.543/7.947/0.287 ms
+12/08/26 03:25:04 EST -0500 | PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+12/08/26 03:25:04 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=1 ttl=115 time=6.85 ms
+12/08/26 03:25:05 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=2 ttl=115 time=6.94 ms
+12/08/26 03:25:06 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=3 ttl=115 time=6.87 ms
+12/08/26 03:25:06 EST -0500 | 
+12/08/26 03:25:06 EST -0500 | --- 8.8.8.8 ping statistics ---
+12/08/26 03:25:06 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+12/08/26 03:25:06 EST -0500 | rtt min/avg/max/mdev = 6.848/6.883/6.938/0.039 ms
+12/08/26 03:25:06 EST -0500 | ##########  END  ##########
