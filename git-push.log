@@ -216539,3 +216539,61 @@ Completed at 08/17/23 06:22:17 EST
 12/28/26 01:01:59 EST -0500 | ssh_dispatch_run_fatal: Connection to 140.82.114.3 port 22: Connection timed out
 12/28/26 01:01:59 EST -0500 | fatal: Could not read from remote repository.
 12/28/26 01:01:59 EST -0500 | 
+12/28/26 01:01:59 EST -0500 | Please make sure you have the correct access rights
+12/28/26 01:01:59 EST -0500 | and the repository exists.
+12/28/26 01:01:59 EST -0500 | Failed to push: 42286cdc9c8c139db45ead3097d145dfe62ce836
+12/28/26 01:01:59 EST -0500 | Processing: /data/norvel-logs
+12/28/26 01:02:01 EST -0500 | [norvel-logs 90805281] Mon 2026-12-28 01:01:59 EST
+12/28/26 01:02:01 EST -0500 |  2 files changed, 22 insertions(+)
+12/28/26 01:02:01 EST -0500 | Found unpushed commit(s).
+12/28/26 01:02:08 EST -0500 | To github.com:FLARE-forecast/FCRE-data.git
+12/28/26 01:02:08 EST -0500 |    8e41176d..ec33e080  ec33e0806a0cd5a37b1502323447a4368cf9a88c -> norvel-logs
+12/28/26 01:02:08 EST -0500 | Successfully pushed: ec33e0806a0cd5a37b1502323447a4368cf9a88c
+12/28/26 01:02:16 EST -0500 | To github.com:FLARE-forecast/FCRE-data.git
+12/28/26 01:02:16 EST -0500 |    ec33e080..90663031  906630318db92e8f19d2c1f0a90c44d6788fefa4 -> norvel-logs
+12/28/26 01:02:16 EST -0500 | Successfully pushed: 906630318db92e8f19d2c1f0a90c44d6788fefa4
+12/28/26 01:02:24 EST -0500 | To github.com:FLARE-forecast/FCRE-data.git
+12/28/26 01:02:24 EST -0500 |    90663031..9af0a663  9af0a663bb52ef4b02edb57f6baaac89866065c2 -> norvel-logs
+12/28/26 01:02:24 EST -0500 | Successfully pushed: 9af0a663bb52ef4b02edb57f6baaac89866065c2
+12/28/26 01:02:29 EST -0500 | To github.com:FLARE-forecast/FCRE-data.git
+12/28/26 01:02:29 EST -0500 |    9af0a663..13bdba84  13bdba843050001ff4dd0cc707a1707ecdc9cc16 -> norvel-logs
+12/28/26 01:02:29 EST -0500 | Successfully pushed: 13bdba843050001ff4dd0cc707a1707ecdc9cc16
+12/28/26 01:02:35 EST -0500 | To github.com:FLARE-forecast/FCRE-data.git
+12/28/26 01:02:35 EST -0500 |    13bdba84..90805281  90805281d02c5bf61778881111de270d065af42c -> norvel-logs
+12/28/26 01:02:35 EST -0500 | Successfully pushed: 90805281d02c5bf61778881111de270d065af42c
+12/28/26 01:02:35 EST -0500 | ##########  END  ##########
+12/28/26 08:30:02 EST -0500 | ########## START ##########
+12/28/26 08:30:02 EST -0500 | Processing: /data/fcre-metstation-data
+12/28/26 08:30:11 EST -0500 | [fcre-metstation-data cfc4542] Mon 2026-12-28 08:30:02 EST
+12/28/26 08:30:11 EST -0500 |  2 files changed, 920 insertions(+)
+12/28/26 08:30:11 EST -0500 | Found unpushed commit(s).
+12/28/26 08:30:33 EST -0500 | remote: warning: See https://gh.io/lfs for more information.        
+12/28/26 08:30:33 EST -0500 | remote: warning: File FCRmet.csv is 61.53 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+12/28/26 08:30:33 EST -0500 | remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+12/28/26 08:30:36 EST -0500 | To github.com:FLARE-forecast/FCRE-data.git
+12/28/26 08:30:36 EST -0500 |    1b1adfd..42286cd  42286cdc9c8c139db45ead3097d145dfe62ce836 -> fcre-metstation-data
+12/28/26 08:30:36 EST -0500 | Successfully pushed: 42286cdc9c8c139db45ead3097d145dfe62ce836
+12/28/26 08:30:49 EST -0500 | remote: warning: See https://gh.io/lfs for more information.        
+12/28/26 08:30:49 EST -0500 | remote: warning: File FCRmet.csv is 61.53 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+12/28/26 08:30:49 EST -0500 | remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+12/28/26 08:30:51 EST -0500 | To github.com:FLARE-forecast/FCRE-data.git
+12/28/26 08:30:51 EST -0500 |    42286cd..cc1be0c  cc1be0ceb21a94a84a798cbb5d0d5d0f07a6f84d -> fcre-metstation-data
+12/28/26 08:30:51 EST -0500 | Successfully pushed: cc1be0ceb21a94a84a798cbb5d0d5d0f07a6f84d
+12/28/26 08:31:06 EST -0500 | remote: warning: See https://gh.io/lfs for more information.        
+12/28/26 08:31:07 EST -0500 | remote: warning: File FCRmet.csv is 61.56 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+12/28/26 08:31:07 EST -0500 | remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+12/28/26 08:31:09 EST -0500 | To github.com:FLARE-forecast/FCRE-data.git
+12/28/26 08:31:09 EST -0500 |    cc1be0c..6828bc4  6828bc45a6b32487c7dc73be2b2ff3b2ec302d2a -> fcre-metstation-data
+12/28/26 08:31:09 EST -0500 | Successfully pushed: 6828bc45a6b32487c7dc73be2b2ff3b2ec302d2a
+12/28/26 08:31:21 EST -0500 | remote: warning: See https://gh.io/lfs for more information.        
+12/28/26 08:31:21 EST -0500 | remote: warning: File FCRmet.csv is 61.56 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+12/28/26 08:31:21 EST -0500 | remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+12/28/26 08:31:25 EST -0500 | To github.com:FLARE-forecast/FCRE-data.git
+12/28/26 08:31:25 EST -0500 |    6828bc4..8e8f94c  8e8f94c2e6b2555fab588ed0028e8e1194b62861 -> fcre-metstation-data
+12/28/26 08:31:25 EST -0500 | Successfully pushed: 8e8f94c2e6b2555fab588ed0028e8e1194b62861
+12/28/26 08:31:49 EST -0500 | remote: warning: See https://gh.io/lfs for more information.        
+12/28/26 08:31:50 EST -0500 | remote: warning: File FCRmet.csv is 61.61 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+12/28/26 08:31:50 EST -0500 | remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+12/28/26 08:31:54 EST -0500 | To github.com:FLARE-forecast/FCRE-data.git
+12/28/26 08:31:54 EST -0500 |    8e8f94c..cfc4542  cfc4542e95043970939d988df8809802e6c6f50a -> fcre-metstation-data
+12/28/26 08:31:54 EST -0500 | Successfully pushed: cfc4542e95043970939d988df8809802e6c6f50a
