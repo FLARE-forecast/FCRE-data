@@ -16,7 +16,7 @@ qaqc_fcrmet <- function(data_file = 'https://raw.githubusercontent.com/FLARE-for
                         output_file = NULL,
                         start_date = NULL,
                         end_date = NULL,
-                        notes = FALSE){
+                        notes_add = FALSE){
 
   
   #### Name the data file ####
@@ -612,7 +612,7 @@ qaqc_fcrmet <- function(data_file = 'https://raw.githubusercontent.com/FLARE-for
   # }
   
   ## Should we include notes columns? Remove if notes is false
-  if (notes == FALSE){
+  if (notes_add == FALSE){
     Met_final <- Met_final |> select(-contains('Note'))
   }
   
